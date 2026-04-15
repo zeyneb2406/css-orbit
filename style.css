@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;    
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative
+}
+
+.inner-orbit{
+ position: absolute;
+ border: 2px dashed #A7CEFC;
+ border-radius: 50%;
+ width: 380px;
+ height: 380px;
+}
+
+.inner-orbit .blue-dot{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 180px;
+    transform: translate(-50%, -50%);
+    background-color: rgb(88, 88, 239);
+    border-radius: 50%;
+}
+
+.light-blue{
+    width: 70px;
+    height: 70px;
+    background-color: #37A3FF;
+    border-radius: 50%;
+    position: absolute;
+    left: 380px;
+    top: 180px;
+     transform: translate(-50%, -50%);
+}
+
+.green-dot{
+    width: 70px;
+    height: 70px;
+    background-color:#0dc00a ;
+    border-radius: 50%;
+    position: absolute;
+    right: 120px;
+    bottom: 310px;
+     transform: translate(-50%, -50%);
+}
+
+.orange-dot{
+    width: 70px;
+    height: 70px;
+    background-color:#FFBF60 ;
+    border-radius: 50%;
+    position: absolute;
+    right: 120px;
+    top: 370px;
+    transform: translate(-50%, -50%);
+}
+
+.outer-orbit{
+position: absolute;
+ border: 2px dashed #A7CEFC;
+ border-radius: 50%;
+ width: 650px;
+ height: 650px;
+}
+
+.red-dot{
+    width: 70px;
+    height: 70px;
+    background-color:#FF5758 ;
+    border-radius: 50%;
+    position: absolute;
+    left: 1px;
+    top: 316px;
+    transform: translate(-50%, -50%);
+}
+
+.yellow-dot{
+    width: 70px;
+    height: 70px;
+    background-color:#FFDC4D ;
+    border-radius: 50%;
+    position: absolute;
+    left: 110px;
+    top: 85px;
+    transform: translate(-50%, -50%);
+}
+
+.outer-orbit .blue-dot{
+    width: 70px;
+    height: 70px;
+    background-color: #37A3FF;
+    border-radius: 50%;
+    position: absolute;
+    left: 120px;
+    top: 580px;
+    transform: translate(-50%, -50%);
+}
+
+.outer-orbit .light-blue-dot{
+    width: 70px;
+    height: 70px;
+    background-color: #37A3FF;
+    border-radius: 50%;
+    position: absolute;
+    left: 530px;
+    top: 67px;
+}
+
+.outer-orbit .green-dot{
+    width: 70px;
+    height: 70px;
+    background-color:#0dc00a ;
+    border-radius: 50%;
+    position: absolute;
+    left: 620px;
+    top: 460px;
+     transform: translate(-50%, -50%);
+}
